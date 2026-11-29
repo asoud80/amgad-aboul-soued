@@ -81,6 +81,40 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 /* reveal */
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
+
+/* hover effects */
+.tag{transition:transform .2s ease,background .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease;cursor:default}
+.tag:hover{transform:translateY(-4px) scale(1.06);background:var(--accent);color:#1a1405;border-color:var(--accent);box-shadow:0 8px 20px rgba(232,176,74,.3)}
+.bar{transition:transform .2s ease;padding:2px 0}
+.bar:hover{transform:translateX(6px)}
+.bar:hover .t span:first-child{color:var(--accent)}
+.bar:hover .fl{filter:brightness(1.25);box-shadow:0 0 14px rgba(232,176,74,.55)}
+.stat{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.stat:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.photo img{transition:transform .6s ease}.photo:hover img{transform:scale(1.05)}
+.job{transition:transform .25s ease}.job:hover{transform:translateX(6px)}.job:hover:before{background:var(--accent)}
+.job h3{transition:color .2s}.job:hover h3{color:var(--accent)}
+.card:hover h3{color:var(--accent)}.card h3{transition:color .2s}
+.svc:hover .ic{background:var(--accent2);color:#06201d;transform:rotate(-6deg) scale(1.08)}.svc .ic{transition:.25s}
+.faq details{transition:border-color .2s,transform .2s}.faq details:hover{border-color:var(--accent);transform:translateX(4px)}
+.links .btn:hover{transform:translateY(-3px)}.btn{transition:.2s}
+nav a{position:relative}nav a:after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--accent);transition:width .25s}nav a:hover:after,nav a.on:after{width:100%}
+/* form validation */
+form.cf label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
+form.cf .f.bad input,form.cf .f.bad textarea{border-color:#ef6b6b}
+form.cf .f.ok input,form.cf .f.ok textarea{border-color:#3fbf8f}
+form.cf .err{display:none;color:#ff8f8f;font-size:12.5px;margin-top:5px}
+form.cf .f.bad .err{display:block}
+form.cf .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+form.cf button[disabled]{opacity:.6;cursor:wait}
+#thanks{display:none;max-width:620px;margin:30px auto 0;padding:34px 24px;border:1px solid #3fbf8f;border-radius:var(--radius);background:rgba(63,191,143,.08);text-align:center}
+#thanks .chk{width:56px;height:56px;border-radius:50%;background:#3fbf8f;color:#052016;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;animation:pop .5s ease}
+#thanks h3{font-size:22px;margin-bottom:6px}#thanks p{color:var(--muted)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+#formmsg{display:none;margin-top:4px;padding:12px 14px;border-radius:12px;border:1px solid #ef6b6b;background:rgba(239,107,107,.1);font-size:14px;color:#ffb3b3}
+#formmsg a{color:var(--accent);text-decoration:underline}
+@media (max-width:560px){.stats{grid-template-columns:1fr 1fr}.stat strong{font-size:28px}.links .btn{width:100%;text-align:center}.cta .btn{flex:1 1 auto;text-align:center}}
+@media (hover:none){.tag:hover,.bar:hover,.stat:hover,.job:hover,.faq details:hover{transform:none}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media (max-width:760px){.hero{padding:64px 0 48px}section{padding:52px 0}}
 
@@ -160,6 +194,40 @@ nav a.on{color:var(--accent)}
   nav ul li{padding:12px 0;border-bottom:1px solid var(--line)}
   .nav>.btn{display:none}
 }
+
+/* hover effects */
+.tag{transition:transform .2s ease,background .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease;cursor:default}
+.tag:hover{transform:translateY(-4px) scale(1.06);background:var(--accent);color:#1a1405;border-color:var(--accent);box-shadow:0 8px 20px rgba(232,176,74,.3)}
+.bar{transition:transform .2s ease;padding:2px 0}
+.bar:hover{transform:translateX(6px)}
+.bar:hover .t span:first-child{color:var(--accent)}
+.bar:hover .fl{filter:brightness(1.25);box-shadow:0 0 14px rgba(232,176,74,.55)}
+.stat{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.stat:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.photo img{transition:transform .6s ease}.photo:hover img{transform:scale(1.05)}
+.job{transition:transform .25s ease}.job:hover{transform:translateX(6px)}.job:hover:before{background:var(--accent)}
+.job h3{transition:color .2s}.job:hover h3{color:var(--accent)}
+.card:hover h3{color:var(--accent)}.card h3{transition:color .2s}
+.svc:hover .ic{background:var(--accent2);color:#06201d;transform:rotate(-6deg) scale(1.08)}.svc .ic{transition:.25s}
+.faq details{transition:border-color .2s,transform .2s}.faq details:hover{border-color:var(--accent);transform:translateX(4px)}
+.links .btn:hover{transform:translateY(-3px)}.btn{transition:.2s}
+nav a{position:relative}nav a:after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--accent);transition:width .25s}nav a:hover:after,nav a.on:after{width:100%}
+/* form validation */
+form.cf label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
+form.cf .f.bad input,form.cf .f.bad textarea{border-color:#ef6b6b}
+form.cf .f.ok input,form.cf .f.ok textarea{border-color:#3fbf8f}
+form.cf .err{display:none;color:#ff8f8f;font-size:12.5px;margin-top:5px}
+form.cf .f.bad .err{display:block}
+form.cf .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+form.cf button[disabled]{opacity:.6;cursor:wait}
+#thanks{display:none;max-width:620px;margin:30px auto 0;padding:34px 24px;border:1px solid #3fbf8f;border-radius:var(--radius);background:rgba(63,191,143,.08);text-align:center}
+#thanks .chk{width:56px;height:56px;border-radius:50%;background:#3fbf8f;color:#052016;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;animation:pop .5s ease}
+#thanks h3{font-size:22px;margin-bottom:6px}#thanks p{color:var(--muted)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+#formmsg{display:none;margin-top:4px;padding:12px 14px;border-radius:12px;border:1px solid #ef6b6b;background:rgba(239,107,107,.1);font-size:14px;color:#ffb3b3}
+#formmsg a{color:var(--accent);text-decoration:underline}
+@media (max-width:560px){.stats{grid-template-columns:1fr 1fr}.stat strong{font-size:28px}.links .btn{width:100%;text-align:center}.cta .btn{flex:1 1 auto;text-align:center}}
+@media (hover:none){.tag:hover,.bar:hover,.stat:hover,.job:hover,.faq details:hover{transform:none}}
 @media (prefers-reduced-motion:reduce){.hero .bg,.blob,.play,.typed{animation:none}}
 
 @media print{header,.cta,.links,.btn{display:none}body{background:#fff;color:#000}.card,.stat{border-color:#ccc;background:#fff}.card p,.card li,.job ul,.lead,.org,.about p{color:#222}section{break-inside:avoid}}
@@ -209,10 +277,10 @@ nav a.on{color:var(--accent)}
       </div>
     </div>
     <div class="stats">
-      <div class="stat"><strong><span class="cnt" data-to="15">0</span>+</strong><span>years in ERP delivery and IT operations</span></div>
-      <div class="stat"><strong><span class="cnt" data-to="12">0</span>+</strong><span>concurrent initiatives managed</span></div>
-      <div class="stat"><strong><span class="cnt" data-to="90">0</span>%</strong><span>on-time, on-budget delivery rate</span></div>
-      <div class="stat"><strong><span class="cnt" data-to="500">0</span>+</strong><span>end users and administrators trained</span></div>
+      <div class="stat"><strong>+<span class="cnt" data-to="15">15</span></strong><span>years in ERP delivery and IT operations</span></div>
+      <div class="stat"><strong>+<span class="cnt" data-to="12">12</span></strong><span>concurrent initiatives managed</span></div>
+      <div class="stat"><strong>+<span class="cnt" data-to="90">90</span>%</strong><span>on-time, on-budget delivery rate</span></div>
+      <div class="stat"><strong>+<span class="cnt" data-to="500">500</span></strong><span>end users and administrators trained</span></div>
     </div>
   </div>
 </div>
@@ -402,14 +470,17 @@ nav a.on{color:var(--accent)}
       <a class="btn ghost" href="https://www.linkedin.com/in/amgad-aboulseoud/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="https://github.com/asoud80" target="_blank" rel="noopener">GitHub</a>
     </div>
-    <form class="cf" id="cf">
-      <input id="cn" placeholder="Your name" required>
-      <input id="ce" type="email" placeholder="Your email" required>
-      <input id="cs" placeholder="Subject">
-      <textarea id="cm" rows="5" placeholder="Message" required></textarea>
-      <button class="btn primary" type="submit">Send message</button>
-      <small style="color:var(--muted)">This opens your email app with the message ready to send.</small>
+    <form class="cf" id="cf" novalidate>
+      <div class="f"><label for="cn">Name</label><input id="cn" name="name" autocomplete="name" maxlength="60" placeholder="Your name"><div class="err"></div></div>
+      <div class="f"><label for="ce">Email</label><input id="ce" name="email" type="email" autocomplete="email" maxlength="100" placeholder="you@example.com"><div class="err"></div></div>
+      <div class="f"><label for="cp">Phone (optional)</label><input id="cp" name="phone" type="tel" autocomplete="tel" maxlength="20" placeholder="+20 100 000 0000"><div class="err"></div></div>
+      <div class="f"><label for="cs">Subject</label><input id="cs" name="subject" maxlength="100" placeholder="What is this about?"><div class="err"></div></div>
+      <div class="f"><label for="cm">Message</label><textarea id="cm" name="message" rows="5" maxlength="1500" placeholder="Tell me about your project"></textarea><div class="err"></div></div>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div id="formmsg" role="alert"></div>
+      <button class="btn primary" type="submit" id="sendbtn">Send message</button>
     </form>
+    <div id="thanks" role="status"><div class="chk">&#10003;</div><h3>Thank you!</h3><p>Your details were sent successfully. I will get back to you soon.</p></div>
     <p style="margin-top:22px;color:var(--muted);font-size:14px">Cairo / Giza, Egypt</p>
   </div>
 </section>
@@ -426,7 +497,7 @@ nav a.on{color:var(--accent)}
   window.addEventListener('load',function(){setTimeout(function(){$('#pre').classList.add('hide')},250)});
   setTimeout(function(){$('#pre').classList.add('hide')},2500);
   /* typed text */
-  var items=['Digital Transformation Project Manager','ERP Project Manager','Frontend Web Developer','IT Manager'],ti=0,ci=0,del=false,el=$('#typed');
+  var items=['IT Manager','Digital Transformation Project Manager','Angular Frontend Developer','ERP Project Manager'],ti=0,ci=0,del=false,el=$('#typed');
   function type(){
     var w=items[ti];
     if(reduce){el.textContent=items[0];return}
@@ -438,7 +509,7 @@ nav a.on{color:var(--accent)}
   }
   type();
   /* reveal, counters, skill bars */
-  function count(e){var to=+e.dataset.to,s=null;function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1400,1);e.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+  function count(e){var to=+e.dataset.to,s=null;function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1800,1);e.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);else e.textContent=to}e.textContent=0;requestAnimationFrame(f);setTimeout(function(){e.textContent=to},2600)}
   var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;
     if(e.classList.contains('rv'))e.classList.add('in');
     if(e.classList.contains('cnt')){reduce?e.textContent=e.dataset.to:count(e)}
@@ -472,10 +543,31 @@ nav a.on{color:var(--accent)}
       c.addEventListener('mouseleave',function(){c.style.transform=''});
     });
   }
-  /* contact form -> mailto */
-  $('#cf').addEventListener('submit',function(e){e.preventDefault();
-    var s=encodeURIComponent($('#cs').value||('Message from '+$('#cn').value)),b=encodeURIComponent($('#cm').value+'\n\n'+$('#cn').value+' ('+$('#ce').value+')');
-    location.href='mailto:amgad_a.soud@outlook.com?subject='+s+'&body='+b});
+  /* contact form: validation + send to email */
+  var F=$('#cf'),fields={
+    cn:function(v){return v.length<2?'Please enter your name (at least 2 characters).':(/^[\p{L}][\p{L} .'\-]{1,59}$/u.test(v)?'':'Name can only contain letters and spaces.')},
+    ce:function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)?'':'Please enter a valid email address.'},
+    cp:function(v){return v===''||/^\+?[0-9 ()\-]{7,20}$/.test(v)?'':'Please enter a valid phone number or leave it empty.'},
+    cs:function(v){return v.length<3?'Please enter a subject (at least 3 characters).':''},
+    cm:function(v){return v.length<10?'Please write a message (at least 10 characters).':''}
+  };
+  function check(id){var el=$('#'+id),v=el.value.trim(),m=fields[id](v),f=el.parentNode;f.classList.toggle('bad',!!m);f.classList.toggle('ok',!m&&v!=='');$('.err',f).textContent=m;return !m}
+  Object.keys(fields).forEach(function(id){var el=$('#'+id);el.addEventListener('blur',function(){check(id)});el.addEventListener('input',function(){if(el.parentNode.classList.contains('bad'))check(id)})});
+  F.addEventListener('submit',function(e){e.preventDefault();
+    var ok=true,first=null;Object.keys(fields).forEach(function(id){if(!check(id)){ok=false;if(!first)first=id}});
+    var msg=$('#formmsg');msg.style.display='none';
+    if(!ok){$('#'+first).focus();return}
+    if(F._honey&&F._honey.value)return;
+    var btn=$('#sendbtn');btn.disabled=true;btn.textContent='Sending...';
+    var data={name:$('#cn').value.trim(),email:$('#ce').value.trim(),phone:$('#cp').value.trim(),subject:$('#cs').value.trim(),message:$('#cm').value.trim(),_subject:'Portfolio message: '+$('#cs').value.trim(),_replyto:$('#ce').value.trim(),_template:'table',_captcha:'false',_honey:''};
+    var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){ctl&&ctl.abort()},15000);
+    fetch('https://formsubmit.co/ajax/amgad_a.soud@outlook.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data),signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw new Error('fail');return j})})
+      .then(function(){clearTimeout(tm);F.style.display='none';var t=$('#thanks');t.style.display='block';t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})})
+      .catch(function(){clearTimeout(tm);btn.disabled=false;btn.textContent='Send message';
+        var s=encodeURIComponent(data.subject),b=encodeURIComponent(data.message+'\n\n'+data.name+' ('+data.email+')');
+        msg.innerHTML='Sorry, your message could not be sent right now. Please try again, or <a href="mailto:amgad_a.soud@outlook.com?subject='+s+'&body='+b+'">send it by email</a>.';msg.style.display='block'});
+  });
 })();
 </script>
 </body>
