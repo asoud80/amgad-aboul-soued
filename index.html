@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amgad Aboul Seoud | IT Manager &amp; Digital Transformation Project Manager</title>
-<meta name="description" content="IT Manager and Digital Transformation Project Manager with 15+ years in ERP delivery and IT operations. Microsoft Dynamics 365 Finance and Supply Chain, hospitality IT, Cairo, Egypt.">
-<meta property="og:title" content="Amgad Aboul Seoud | IT Manager &amp; Digital Transformation PM">
+<title>Amgad Aboul Seoud | Digital Transformation Project Manager &amp; Frontend Developer</title>
+<meta name="description" content="Digital Transformation Project Manager and Frontend Web Developer. 15+ years in Microsoft Dynamics 365 ERP delivery and IT operations, plus freelance responsive web development. Cairo, Egypt.">
+<meta property="og:title" content="Amgad Aboul Seoud | Digital Transformation PM &amp; Frontend Developer">
 <meta property="og:description" content="15+ years delivering Microsoft Dynamics 365 and IT operations in hospitality. Cairo, Egypt.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0b1220">
@@ -82,60 +82,187 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-@media (max-width:760px){nav ul{display:none}.hero{padding:64px 0 48px}section{padding:52px 0}}
+@media (max-width:760px){.hero{padding:64px 0 48px}section{padding:52px 0}}
+
+/* progress + preloader */
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent2),var(--accent));z-index:50}
+#pre{position:fixed;inset:0;background:var(--bg);z-index:100;display:flex;align-items:center;justify-content:center;transition:opacity .5s,visibility .5s}
+#pre.hide{opacity:0;visibility:hidden}
+#pre i{width:46px;height:46px;border:4px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:spin 0.9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* hero with photo bg */
+.hero{min-height:calc(100vh - 64px);display:flex;align-items:center}
+.hero .bg{position:absolute;inset:0;background:url(assets/img/hero-img.jpg) center/cover no-repeat;opacity:.22;animation:kb 22s ease-in-out infinite alternate;z-index:0}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,32,.55),var(--bg) 96%);z-index:0}
+.hero .wrap{position:relative;z-index:1;width:100%}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.35;z-index:0;animation:float 14s ease-in-out infinite alternate}
+.blob.a{width:320px;height:320px;background:#1f6f78;right:8%;top:10%}
+.blob.b{width:260px;height:260px;background:#8a6420;left:4%;bottom:6%;animation-delay:-6s}
+@keyframes float{from{transform:translate(0,0)}to{transform:translate(40px,-30px)}}
+.typed{color:var(--accent);border-right:2px solid var(--accent);padding-right:4px;animation:caret .8s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.who{font-size:15px;color:var(--muted);letter-spacing:3px;text-transform:uppercase}
+.role{font-size:clamp(20px,3vw,28px);margin:6px 0 4px;min-height:1.5em}
+/* video */
+.vid{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:0 20px 60px rgba(0,0,0,.45);aspect-ratio:16/9}
+.vid video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.vid .poster{position:absolute;inset:0;background:url(assets/img/hero-img.jpg) center/cover;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.vid .poster:after{content:"";position:absolute;inset:0;background:rgba(11,18,32,.55)}
+.play{position:relative;z-index:1;width:78px;height:78px;border-radius:50%;background:var(--accent);color:#1a1405;border:0;font-size:26px;cursor:pointer;display:flex;align-items:center;justify-content:center;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,176,74,.55)}70%{box-shadow:0 0 0 22px rgba(232,176,74,0)}100%{box-shadow:0 0 0 0 rgba(232,176,74,0)}}
+.vid .lbl{position:absolute;z-index:1;bottom:12px;left:0;right:0;text-align:center;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#fff}
+.vid .x{position:absolute;top:10px;right:10px;z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:20px;cursor:pointer;display:none}
+.vid.playing .x{display:block}
+.vid.playing .poster{display:none}
+/* about */
+.aboutGrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);position:relative}
+.photo img{display:block;width:100%;height:auto}
+.info p{margin-bottom:6px;color:var(--muted);font-size:16px}
+.info strong{color:var(--text);display:inline-block;min-width:76px}
+.bars{margin-top:22px}
+.bar{margin-bottom:14px}
+.bar .t{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.bar .t span:last-child{color:var(--accent)}
+.bar .tr{height:8px;background:var(--bg2);border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:99px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+/* services */
+.svc{display:flex;gap:14px}
+.svc .ic{flex:none;width:46px;height:46px;border-radius:12px;background:rgba(95,208,197,.12);color:var(--accent2);display:flex;align-items:center;justify-content:center;font-size:22px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;will-change:transform}
+.card:hover{border-color:var(--accent);box-shadow:0 14px 40px rgba(0,0,0,.35)}
+/* faq */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:0 20px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--accent);font-size:22px;line-height:1;transition:transform .25s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{color:var(--muted);padding:0 0 18px;font-size:15px}
+/* form */
+form.cf{max-width:620px;margin:30px auto 0;text-align:left;display:grid;gap:12px}
+form.cf input,form.cf textarea{width:100%;padding:13px 15px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;color:var(--text);font:inherit}
+form.cf input:focus,form.cf textarea:focus{outline:none;border-color:var(--accent)}
+form.cf button{cursor:pointer;font:inherit}
+/* nav extra */
+nav a.on{color:var(--accent)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--text);width:42px;height:38px;border-radius:10px;font-size:20px;cursor:pointer}
+#top2{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#1a1405;border:0;font-size:20px;cursor:pointer;opacity:0;visibility:hidden;transition:.3s;z-index:30}
+#top2.show{opacity:1;visibility:visible}
+.rv.l{transform:translateX(-22px)}.rv.r{transform:translateX(22px)}.rv.in{transform:none}
+@media (max-width:860px){.heroGrid,.aboutGrid{grid-template-columns:1fr}.hero{min-height:auto}}
+@media (max-width:760px){
+  .burger{display:block}
+  nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 22px}
+  nav ul.open{display:flex}
+  nav ul li{padding:12px 0;border-bottom:1px solid var(--line)}
+  .nav>.btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){.hero .bg,.blob,.play,.typed{animation:none}}
+
 @media print{header,.cta,.links,.btn{display:none}body{background:#fff;color:#000}.card,.stat{border-color:#ccc;background:#fff}.card p,.card li,.job ul,.lead,.org,.about p{color:#222}section{break-inside:avoid}}
 </style>
 </head>
 <body>
+
+<div id="pre"><i></i></div>
+<div id="bar"></div>
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top">Amgad <b>Aboul Seoud</b></a>
-    <nav><ul>
+    <nav><ul id="menu">
       <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
       <li><a href="#impact">Impact</a></li>
-      <li><a href="#experience">Experience</a></li>
+      <li><a href="#resume">Resume</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul></nav>
-    <a class="btn ghost" href="#contact">Get in touch</a>
+    <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+    <a class="btn ghost" href="#contact">Hire me</a>
   </div>
 </header>
 
 <main id="top">
 <div class="hero">
+  <div class="bg"></div><div class="shade"></div><div class="blob a"></div><div class="blob b"></div>
   <div class="wrap">
-    <div class="eyebrow">IT Manager &middot; Digital Transformation Project Manager</div>
-    <h1>I turn complex ERP programs into systems <em>people actually use.</em></h1>
-    <p class="lead">15+ years leading Microsoft Dynamics 365 Finance and Supply Chain implementations and running IT for hotels. Based in Cairo, Egypt.</p>
-    <div class="cta">
-      <a class="btn primary" href="#contact">Contact me</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/amgad-aboulseoud/" target="_blank" rel="noopener">LinkedIn profile</a>
+    <div class="heroGrid">
+      <div>
+        <div class="who">I am</div>
+        <h1>Amgad <em>Aboul Seoud</em></h1>
+        <div class="role"><span class="typed" id="typed"></span></div>
+        <p class="lead">15+ years leading Microsoft Dynamics 365 ERP programs and hotel IT, and a freelance front-end developer who builds fast, responsive websites. Cairo, Egypt.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Start a project</a>
+          <a class="btn ghost" href="#resume">View resume</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/amgad-aboulseoud/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="vid" id="vid">
+        <video id="video" preload="none" playsinline controls controlsList="nodownload"><source src="assets/img/itro-video.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+        <div class="poster" id="poster"><button class="play" id="play" aria-label="Play video">&#9654;</button><div class="lbl">Play intro video</div></div>
+        <button class="x" id="vx" aria-label="Close video">&times;</button>
+      </div>
     </div>
     <div class="stats">
-      <div class="stat"><strong>15+</strong><span>years in ERP delivery and IT operations</span></div>
-      <div class="stat"><strong>12+</strong><span>concurrent initiatives managed</span></div>
-      <div class="stat"><strong>90%</strong><span>on-time, on-budget delivery rate</span></div>
-      <div class="stat"><strong>500+</strong><span>end users and administrators trained</span></div>
+      <div class="stat"><strong><span class="cnt" data-to="15">0</span>+</strong><span>years in ERP delivery and IT operations</span></div>
+      <div class="stat"><strong><span class="cnt" data-to="12">0</span>+</strong><span>concurrent initiatives managed</span></div>
+      <div class="stat"><strong><span class="cnt" data-to="90">0</span>%</strong><span>on-time, on-budget delivery rate</span></div>
+      <div class="stat"><strong><span class="cnt" data-to="500">0</span>+</strong><span>end users and administrators trained</span></div>
     </div>
   </div>
 </div>
 
-<section id="about" class="about">
+<section id="about">
   <div class="wrap">
     <div class="kicker">About</div>
-    <h2>Delivery, governance and people</h2>
-    <p>I am an <strong>IT Manager and Digital Transformation Project Manager</strong> who leads <strong>Microsoft Dynamics 365 Finance &amp; Operations and Supply Chain Management</strong> implementations in hospitality, and has managed IT for two hotels.</p>
-    <p>My approach is hybrid Agile and Waterfall delivery, backed by clear governance, risk management, vendor and SLA control, and role-based training so that go-live turns into daily use.</p>
-    <p>I also build simple, responsive websites as a freelance front-end developer.</p>
-    <div style="margin-top:18px">
-      <span class="tag">Dynamics 365 F&amp;O</span><span class="tag">Supply Chain Management</span><span class="tag">Change management</span><span class="tag">Vendor &amp; SLA governance</span><span class="tag">Hospitality IT</span><span class="tag">Hybrid Agile / Waterfall</span>
+    <h2>Digital transformation lead and front-end developer</h2>
+    <div class="aboutGrid">
+      <div class="photo rv l"><img src="assets/img/profile-img.jpg" alt="Amgad Aboul Seoud" loading="lazy"></div>
+      <div class="rv r">
+        <p style="color:var(--muted);font-size:17px;margin-bottom:14px">Hi, I&rsquo;m Amgad Aboul Seoud, an <strong style="color:var(--text)">IT Manager and Digital Transformation Project Manager</strong> with 15+ years in ERP delivery and IT operations. I lead Microsoft Dynamics 365 Finance &amp; Operations and Supply Chain Management implementations in hospitality, and I have managed IT for two hotels.</p>
+        <p style="color:var(--muted);font-size:17px;margin-bottom:18px">Alongside this, I work as a <strong style="color:var(--text)">freelance front-end web developer</strong>, building responsive, user-friendly websites with HTML, CSS, JavaScript and Angular.</p>
+        <div class="info">
+          <p><strong>Name</strong> Amgad Aboul Seoud</p>
+          <p><strong>Profile</strong> Digital Transformation Project Manager &amp; Frontend Web Developer</p>
+          <p><strong>Email</strong> amgad_a.soud@outlook.com</p>
+          <p><strong>Phone</strong> (+20) 100-446-6364</p>
+          <p><strong>Location</strong> Cairo / Giza, Egypt</p>
+        </div>
+        <div class="bars">
+          <div class="bar"><div class="t"><span>HTML</span><span>100%</span></div><div class="tr"><div class="fl" data-w="100"></div></div></div>
+          <div class="bar"><div class="t"><span>CSS</span><span>95%</span></div><div class="tr"><div class="fl" data-w="95"></div></div></div>
+          <div class="bar"><div class="t"><span>JavaScript</span><span>75%</span></div><div class="tr"><div class="fl" data-w="75"></div></div></div>
+          <div class="bar"><div class="t"><span>Angular</span><span>75%</span></div><div class="tr"><div class="fl" data-w="75"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="kicker">Services</div>
+    <h2>Front-end development for your business</h2>
+    <p class="lead" style="margin-bottom:30px">Visually clean, user-friendly websites that improve your online presence.</p>
+    <div class="grid g3">
+      <div class="card svc rv"><div class="ic">&#128241;</div><div><h3>Responsive Web Design</h3><p>Adaptable websites that give a seamless experience across all devices.</p></div></div>
+      <div class="card svc rv"><div class="ic">&#127912;</div><div><h3>User Interface (UI) Development</h3><p>Intuitive interfaces that improve interaction and satisfaction, built from Figma designs.</p></div></div>
+      <div class="card svc rv"><div class="ic">&#127760;</div><div><h3>Cross-Browser Compatibility</h3><p>Consistent performance and appearance across different browsers.</p></div></div>
+      <div class="card svc rv"><div class="ic">&#9889;</div><div><h3>Performance Optimization</h3><p>Faster pages for a better user experience and better search ranking.</p></div></div>
+      <div class="card svc rv"><div class="ic">&#128279;</div><div><h3>API Integration</h3><p>Connecting your front end to back-end services for smooth data flow.</p></div></div>
+      <div class="card svc rv"><div class="ic">&#128269;</div><div><h3>Code Review &amp; Quality Assurance</h3><p>Reviews and QA so your front-end code stays maintainable, efficient and bug-free.</p></div></div>
     </div>
   </div>
 </section>
 
 <section id="impact">
   <div class="wrap">
-    <div class="kicker">Impact</div>
+    <div class="kicker">Digital transformation</div>
     <h2>Results I can point to</h2>
     <div class="grid g4">
       <div class="card rv"><h3>25% higher efficiency, 15% lower cost</h3><p>Dynamics 365 Finance and Supply Chain Management implementations improved operational efficiency by 25% and cut total costs by 15%.</p></div>
@@ -146,11 +273,26 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
   </div>
 </section>
 
-<section id="experience">
+<section id="resume">
   <div class="wrap">
-    <div class="kicker">Experience</div>
-    <h2>Career</h2>
+    <div class="kicker">Resume</div>
+    <h2>Education and experience</h2>
+    <div class="grid g2" style="margin-bottom:46px">
+      <div class="card rv"><h3>Master of Software Engineering</h3><p style="color:var(--accent2);font-size:13px;font-weight:600">2022 &ndash; Present</p><p>Faculty of Computers &amp; Artificial Intelligence, Helwan University, Egypt. Specializing in advanced software solutions and the latest advancements in the software development lifecycle (SDLC).</p></div>
+      <div class="card rv"><h3>Diploma in Computer Science</h3><p style="color:var(--accent2);font-size:13px;font-weight:600">2018 &ndash; 2020</p><p>Faculty of Computers &amp; Information Systems, Cairo University, Egypt. Graduated with a grade of Very Good, covering foundational and advanced computer science concepts.</p></div>
+    </div>
     <div class="tl">
+      <div class="job rv">
+        <div class="when">March 2022 &ndash; Present</div>
+        <h3>Frontend Web Developer</h3>
+        <div class="org">Freelance</div>
+        <ul>
+          <li>Building static and responsive websites with <b>HTML, CSS and JavaScript</b>, and Angular for larger front ends.</li>
+          <li>Making sites look good on every device with responsive design.</li>
+          <li>Turning design mockups from tools like Figma into working pages.</li>
+          <li>Keeping up with new technologies and frameworks.</li>
+        </ul>
+      </div>
       <div class="job rv">
         <div class="when">July 2017 &ndash; Present</div>
         <h3>Digital Transformation Project Manager</h3>
@@ -215,16 +357,16 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
   <div class="wrap">
     <div class="kicker">Projects</div>
     <h2>Selected work</h2>
-    <div class="grid g2">
-      <div class="card rv">
-        <h3>Microsoft Dynamics 365 Enterprise Rollout</h3>
-        <p>Rollout of Dynamics 365 Finance &amp; Operations and Supply Chain Management, with AI-powered analytics. Unified workflows across Finance, HR and SCM and removed 5 legacy reporting silos, cutting reconciliation time by 50%. 12+ concurrent projects tracked by milestone.</p>
-        <div style="margin-top:12px"><span class="tag">Dynamics 365</span><span class="tag">Finance</span><span class="tag">HR</span><span class="tag">SCM</span></div>
-      </div>
+    <div class="grid g3">
       <div class="card rv">
         <h3>Web &amp; Mobile Asset Tracking System</h3>
         <p>Web and mobile application for 200,000+ assets and 30+ users, with QR code scanning, real-time inventory updates and AI-powered analytics. Reduced duplicate asset purchases by 40%.</p>
         <div style="margin-top:12px"><span class="tag">ASP.NET</span><span class="tag">SQL Server</span><span class="tag">JavaScript</span><span class="tag">QR scanning</span></div>
+      </div>
+      <div class="card rv">
+        <h3>Microsoft Dynamics 365 Enterprise Rollout</h3>
+        <p>Rollout of Dynamics 365 Finance &amp; Operations and Supply Chain Management, with AI-powered analytics. Unified workflows across Finance, HR and SCM and removed 5 legacy reporting silos, cutting reconciliation time by 50%.</p>
+        <div style="margin-top:12px"><span class="tag">Dynamics 365</span><span class="tag">Finance</span><span class="tag">HR</span><span class="tag">SCM</span></div>
       </div>
       <div class="card rv">
         <h3>Microsoft Dynamics GP Implementation</h3>
@@ -232,27 +374,20 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
         <div style="margin-top:12px"><span class="tag">Dynamics GP</span><span class="tag">SQL Server</span></div>
       </div>
     </div>
+    <h3 style="margin:44px 0 14px;font-size:15px;color:var(--accent);letter-spacing:.3px">Skills</h3>
+    <div>
+      <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Angular</span><span class="tag">API integration</span><span class="tag">Figma to code</span><span class="tag">Git</span><span class="tag">Dynamics 365 F&amp;O</span><span class="tag">Supply Chain Management</span><span class="tag">Dynamics GP</span><span class="tag">Sure Step</span><span class="tag">Data migration (ETL)</span><span class="tag">SQL Server</span><span class="tag">Oracle</span><span class="tag">MongoDB</span><span class="tag">Jira</span><span class="tag">Hybrid Agile / Waterfall</span><span class="tag">Scrum</span><span class="tag">Change management</span><span class="tag">Vendor &amp; SLA governance</span><span class="tag">Risk management</span><span class="tag">Fidelio PMS</span>
+    </div>
   </div>
 </section>
 
-<section id="skills">
+<section id="faq" class="faq">
   <div class="wrap">
-    <div class="kicker">Skills</div>
-    <h2>What I work with</h2>
-    <div class="grid g2">
-      <div class="card skillgroup rv"><h3>ERP &amp; digital transformation</h3>
-        <span class="tag">Dynamics 365 F&amp;O</span><span class="tag">Supply Chain Management</span><span class="tag">Project Operations</span><span class="tag">Dynamics GP</span><span class="tag">Sure Step</span><span class="tag">Data migration (ETL)</span><span class="tag">System integration</span><span class="tag">UAT</span></div>
-      <div class="card skillgroup rv"><h3>IT &amp; project management</h3>
-        <span class="tag">IT governance</span><span class="tag">SLA management</span><span class="tag">Vendor management</span><span class="tag">Hybrid Agile / Waterfall</span><span class="tag">Scrum</span><span class="tag">Risk management</span><span class="tag">Change management</span><span class="tag">Budget ownership</span><span class="tag">KPI reporting</span><span class="tag">ROI analysis</span></div>
-      <div class="card skillgroup rv"><h3>Technical</h3>
-        <span class="tag">SQL Server</span><span class="tag">Oracle</span><span class="tag">MongoDB</span><span class="tag">ASP.NET</span><span class="tag">HTML5 / CSS3</span><span class="tag">JavaScript</span><span class="tag">Git</span><span class="tag">Jira</span><span class="tag">Fidelio PMS</span></div>
-      <div class="card skillgroup rv"><h3>Leadership</h3>
-        <span class="tag">Team leadership</span><span class="tag">Stakeholder engagement</span><span class="tag">Training facilitation</span><span class="tag">Requirements gathering</span><span class="tag">Business analysis</span></div>
-    </div>
-    <div class="grid g2" style="margin-top:18px">
-      <div class="card rv"><h3>Education</h3><p>Diploma in Computer Science, Cairo University (completed 2020).</p></div>
-      <div class="card rv"><h3>Freelance web development</h3><p>Responsive, static websites in HTML, CSS and JavaScript, built from Figma designs. Since March 2022.</p></div>
-    </div>
+    <div class="kicker">FAQ</div>
+    <h2>Frequently asked questions</h2>
+    <details class="rv"><summary>What tools and skills do you use to build websites?</summary><p>HTML, CSS, JavaScript and Angular, with responsive design and performance optimization. My toolkit also includes Git for version control, API integration for data exchange, and testing and debugging.</p></details>
+    <details class="rv"><summary>What is responsive design?</summary><p>Responsive design makes a website look and work well on any screen size. It uses flexible layouts, images and CSS media queries to adapt to different devices.</p></details>
+    <details class="rv"><summary>How do you optimize a website&rsquo;s performance?</summary><p>Fewer HTTP requests, optimized images, browser caching, and smaller CSS and JavaScript files, which improves load times and overall performance.</p></details>
   </div>
 </section>
 
@@ -260,27 +395,87 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
   <div class="wrap">
     <div class="kicker">Contact</div>
     <h2>Let&rsquo;s talk</h2>
-    <p class="lead">Open to IT management and digital transformation roles in Egypt. The fastest way to reach me is email or WhatsApp.</p>
+    <p class="lead">For website projects, collaborations or IT management and digital transformation roles, send a message. Email or WhatsApp is the fastest way.</p>
     <div class="links">
       <a class="btn primary" href="mailto:amgad_a.soud@outlook.com">amgad_a.soud@outlook.com</a>
       <a class="btn ghost" href="https://wa.me/201004466364" target="_blank" rel="noopener">WhatsApp +20 100 446 6364</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/amgad-aboulseoud/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="https://github.com/asoud80" target="_blank" rel="noopener">GitHub</a>
     </div>
-    <p style="margin-top:22px;color:var(--muted);font-size:14px">Giza / Cairo, Egypt</p>
+    <form class="cf" id="cf">
+      <input id="cn" placeholder="Your name" required>
+      <input id="ce" type="email" placeholder="Your email" required>
+      <input id="cs" placeholder="Subject">
+      <textarea id="cm" rows="5" placeholder="Message" required></textarea>
+      <button class="btn primary" type="submit">Send message</button>
+      <small style="color:var(--muted)">This opens your email app with the message ready to send.</small>
+    </form>
+    <p style="margin-top:22px;color:var(--muted);font-size:14px">Cairo / Giza, Egypt</p>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap">&copy; <span id="yr">2026</span> Amgad Aboul Seoud</div></footer>
+<button id="top2" aria-label="Back to top">&uarr;</button>
+<footer><div class="wrap">&copy; <span id="yr">2026</span> Amgad Aboul Seoud. All rights reserved.</div></footer>
 
 <script>
 (function(){
-  document.getElementById('yr').textContent=new Date().getFullYear();
-  var els=document.querySelectorAll('.rv');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});
-  els.forEach(function(e){io.observe(e)});
+  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  $('#yr').textContent=new Date().getFullYear();
+  window.addEventListener('load',function(){setTimeout(function(){$('#pre').classList.add('hide')},250)});
+  setTimeout(function(){$('#pre').classList.add('hide')},2500);
+  /* typed text */
+  var items=['Digital Transformation Project Manager','ERP Project Manager','Frontend Web Developer','IT Manager'],ti=0,ci=0,del=false,el=$('#typed');
+  function type(){
+    var w=items[ti];
+    if(reduce){el.textContent=items[0];return}
+    el.textContent=w.slice(0,ci);
+    if(!del&&ci<w.length){ci++;setTimeout(type,70)}
+    else if(!del){del=true;setTimeout(type,1500)}
+    else if(ci>0){ci--;setTimeout(type,35)}
+    else{del=false;ti=(ti+1)%items.length;setTimeout(type,300)}
+  }
+  type();
+  /* reveal, counters, skill bars */
+  function count(e){var to=+e.dataset.to,s=null;function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1400,1);e.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;
+    if(e.classList.contains('rv'))e.classList.add('in');
+    if(e.classList.contains('cnt')){reduce?e.textContent=e.dataset.to:count(e)}
+    if(e.classList.contains('fl'))e.style.width=e.dataset.w+'%';
+    io.unobserve(e)})},{threshold:.12});
+  $$('.rv,.cnt,.fl').forEach(function(e){io.observe(e)});
+  /* stagger */
+  $$('.grid').forEach(function(g){$$('.rv',g).forEach(function(c,i){c.style.transitionDelay=(i*70)+'ms'})});
+  /* video */
+  var vid=$('#vid'),v=$('#video');
+  function start(){vid.classList.add('playing');v.play&&v.play()}
+  $('#poster').addEventListener('click',start);
+  $('#vx').addEventListener('click',function(){v.pause();v.currentTime=0;vid.classList.remove('playing')});
+  /* nav, progress, active link, top */
+  $('#burger').addEventListener('click',function(){$('#menu').classList.toggle('open')});
+  $$('#menu a').forEach(function(a){a.addEventListener('click',function(){$('#menu').classList.remove('open')})});
+  var secs=$$('section[id]'),links=$$('#menu a');
+  function onscroll(){
+    var h=document.documentElement,sc=h.scrollTop||document.body.scrollTop,max=h.scrollHeight-h.clientHeight;
+    $('#bar').style.width=(max>0?sc/max*100:0)+'%';
+    $('#top2').classList.toggle('show',sc>600);
+    var cur='';secs.forEach(function(s){if(s.getBoundingClientRect().top<120)cur=s.id});
+    links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)});
+  }
+  window.addEventListener('scroll',onscroll,{passive:true});onscroll();
+  $('#top2').addEventListener('click',function(){window.scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+  /* card tilt */
+  if(!reduce&&window.matchMedia('(hover:hover)').matches){
+    $$('.card').forEach(function(c){
+      c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateX('+(-y*5)+'deg) rotateY('+(x*5)+'deg) translateY(-3px)'});
+      c.addEventListener('mouseleave',function(){c.style.transform=''});
+    });
+  }
+  /* contact form -> mailto */
+  $('#cf').addEventListener('submit',function(e){e.preventDefault();
+    var s=encodeURIComponent($('#cs').value||('Message from '+$('#cn').value)),b=encodeURIComponent($('#cm').value+'\n\n'+$('#cn').value+' ('+$('#ce').value+')');
+    location.href='mailto:amgad_a.soud@outlook.com?subject='+s+'&body='+b});
 })();
 </script>
 </body>
