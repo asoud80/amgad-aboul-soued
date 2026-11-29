@@ -515,7 +515,10 @@ form.cf button[disabled]{opacity:.6;cursor:wait}
     if(e.classList.contains('cnt')){reduce?e.textContent=e.dataset.to:count(e)}
     if(e.classList.contains('fl'))e.style.width=e.dataset.w+'%';
     io.unobserve(e)})},{threshold:.12});
-  $$('.rv,.cnt,.fl').forEach(function(e){io.observe(e)});
+  $$('.rv,.fl').forEach(function(e){io.observe(e)});
+  /* counters: start at 0, count only once the stat card is fully on screen */
+  var cio=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var e=$('.cnt',x.target);cio.unobserve(x.target);reduce?e.textContent=e.dataset.to:count(e)})},{threshold:.9,rootMargin:'0px 0px -40px 0px'});
+  $$('.cnt').forEach(function(e){if(!reduce)e.textContent=0;cio.observe(e.parentNode.parentNode)});
   /* stagger */
   $$('.grid').forEach(function(g){$$('.rv',g).forEach(function(c,i){c.style.transitionDelay=(i*70)+'ms'})});
   /* video */
