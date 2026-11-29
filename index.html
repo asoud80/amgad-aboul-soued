@@ -1,574 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>amgad-aboul-seoud</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amgad Aboul Seoud | IT Manager &amp; Digital Transformation Project Manager</title>
+<meta name="description" content="IT Manager and Digital Transformation Project Manager with 15+ years in ERP delivery and IT operations. Microsoft Dynamics 365 Finance and Supply Chain, hospitality IT, Cairo, Egypt.">
+<meta property="og:title" content="Amgad Aboul Seoud | IT Manager &amp; Digital Transformation PM">
+<meta property="og:description" content="15+ years delivering Microsoft Dynamics 365 and IT operations in hospitality. Cairo, Egypt.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia,serif' text-anchor='middle' fill='%23e8b04a'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#101a2e; --card:#13203a; --line:#22314f;
+  --text:#e9eef7; --muted:#9fb0cc; --accent:#e8b04a; --accent2:#5fd0c5;
+  --radius:16px;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:var(--serif);font-size:20px;letter-spacing:.3px}
+.brand b{color:var(--accent)}
+nav ul{display:flex;gap:24px;list-style:none;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--text)}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--accent);transition:.2s}
+.btn.primary{background:var(--accent);color:#1a1405}
+.btn.primary:hover{background:#f2c26b}
+.btn.ghost{color:var(--accent)}
+.btn.ghost:hover{background:rgba(232,176,74,.12)}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:96px 0 72px}
+.hero:before{content:"";position:absolute;inset:-20% -10% auto auto;width:640px;height:640px;background:radial-gradient(circle,rgba(95,208,197,.16),transparent 65%);pointer-events:none}
+.hero:after{content:"";position:absolute;left:-180px;bottom:-260px;width:560px;height:560px;background:radial-gradient(circle,rgba(232,176,74,.13),transparent 65%);pointer-events:none}
+.eyebrow{color:var(--accent2);font-size:13px;letter-spacing:2.4px;text-transform:uppercase;font-weight:600}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1.05;margin:14px 0 18px;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{max-width:690px;font-size:clamp(17px,2.2vw,20px);color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:56px;position:relative;z-index:1}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px}
+.stat strong{display:block;font-family:var(--serif);font-size:34px;font-weight:400;color:var(--accent);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted)}
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--line)}
+.kicker{color:var(--accent2);font-size:12px;letter-spacing:2.4px;text-transform:uppercase;font-weight:600}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vw,40px);margin:8px 0 34px}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(235px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:15px}
+.about p{color:var(--muted);font-size:17px;max-width:760px;margin-bottom:16px}
+.about p strong{color:var(--text);font-weight:600}
+.tag{display:inline-block;font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);margin:3px 4px 3px 0;background:var(--bg2)}
+/* timeline */
+.tl{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--line)}
+.job{position:relative;margin-bottom:36px}
+.job:before{content:"";position:absolute;left:-37px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job .when{font-size:13px;color:var(--accent2);font-weight:600;letter-spacing:.4px}
+.job h3{font-size:21px;margin:2px 0 0}
+.job .org{color:var(--muted);font-size:15px;margin-bottom:10px}
+.job ul{padding-left:18px;color:var(--muted);font-size:15px}
+.job li{margin-bottom:6px}
+.job li b{color:var(--text);font-weight:600}
+/* skills */
+.skillgroup h3{font-size:15px;color:var(--accent);margin-bottom:12px;font-weight:600;letter-spacing:.3px}
+/* contact */
+.contact{text-align:center}
+.contact .lead{margin:0 auto}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px;text-align:center}
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:760px){nav ul{display:none}.hero{padding:64px 0 48px}section{padding:52px 0}}
+@media print{header,.cta,.links,.btn{display:none}body{background:#fff;color:#000}.card,.stat{border-color:#ccc;background:#fff}.card p,.card li,.job ul,.lead,.org,.about p{color:#222}section{break-inside:avoid}}
+</style>
 </head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Amgad <b>Aboul Seoud</b></a>
+    <nav><ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul></nav>
+    <a class="btn ghost" href="#contact">Get in touch</a>
+  </div>
+</header>
 
-<body class="index-page">
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">IT Manager &middot; Digital Transformation Project Manager</div>
+    <h1>I turn complex ERP programs into systems <em>people actually use.</em></h1>
+    <p class="lead">15+ years leading Microsoft Dynamics 365 Finance and Supply Chain implementations and running IT for hotels. Based in Cairo, Egypt.</p>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Contact me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/amgad-aboulseoud/" target="_blank" rel="noopener">LinkedIn profile</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>15+</strong><span>years in ERP delivery and IT operations</span></div>
+      <div class="stat"><strong>12+</strong><span>concurrent initiatives managed</span></div>
+      <div class="stat"><strong>90%</strong><span>on-time, on-budget delivery rate</span></div>
+      <div class="stat"><strong>500+</strong><span>end users and administrators trained</span></div>
+    </div>
+  </div>
+</div>
 
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="kicker">About</div>
+    <h2>Delivery, governance and people</h2>
+    <p>I am an <strong>IT Manager and Digital Transformation Project Manager</strong> who leads <strong>Microsoft Dynamics 365 Finance &amp; Operations and Supply Chain Management</strong> implementations in hospitality, and has managed IT for two hotels.</p>
+    <p>My approach is hybrid Agile and Waterfall delivery, backed by clear governance, risk management, vendor and SLA control, and role-based training so that go-live turns into daily use.</p>
+    <p>I also build simple, responsive websites as a freelance front-end developer.</p>
+    <div style="margin-top:18px">
+      <span class="tag">Dynamics 365 F&amp;O</span><span class="tag">Supply Chain Management</span><span class="tag">Change management</span><span class="tag">Vendor &amp; SLA governance</span><span class="tag">Hospitality IT</span><span class="tag">Hybrid Agile / Waterfall</span>
+    </div>
+  </div>
+</section>
 
-      <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <img src="assets/img/NexusCode.png" alt="">
-        <!-- <h1 class="sitename">DevFolio</h1> -->
-      </a>
+<section id="impact">
+  <div class="wrap">
+    <div class="kicker">Impact</div>
+    <h2>Results I can point to</h2>
+    <div class="grid g4">
+      <div class="card rv"><h3>25% higher efficiency, 15% lower cost</h3><p>Dynamics 365 Finance and Supply Chain Management implementations improved operational efficiency by 25% and cut total costs by 15%.</p></div>
+      <div class="card rv"><h3>70% faster digital adoption</h3><p>Dynamics 365 deployments and process automation accelerated digital adoption by 70%, with ROI reported directly to senior stakeholders.</p></div>
+      <div class="card rv"><h3>500+ people trained</h3><p>Role-based training for 500+ end users and system administrators, reaching 90%+ proficiency within 30 days of go-live.</p></div>
+      <div class="card rv"><h3>40% fewer duplicate asset purchases</h3><p>A web and mobile asset tracking system covering 200,000+ assets reduced duplicate purchases by 40%.</p></div>
+    </div>
+  </div>
+</section>
 
-      <nav id="navmenu" class="navmenu">
+<section id="experience">
+  <div class="wrap">
+    <div class="kicker">Experience</div>
+    <h2>Career</h2>
+    <div class="tl">
+      <div class="job rv">
+        <div class="when">July 2017 &ndash; Present</div>
+        <h3>Digital Transformation Project Manager</h3>
+        <div class="org">EGOTH &middot; Cairo, Egypt</div>
         <ul>
-          <li><a href="#hero" class="active">Home<br></a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li>Led end-to-end ERP implementations integrating <b>Dynamics 365 Finance &amp; Supply Chain Management</b>, improving efficiency by 25% and cutting total costs by 15%.</li>
+          <li>Led cross-functional teams of 10+ and set up governance and risk protocols that sustained a <b>90% on-time, on-budget</b> delivery rate.</li>
+          <li>Owned budgets across 12+ concurrent initiatives, from planning to close-out, with 15% average cost savings through vendor management and resource planning.</li>
+          <li>Wrote 150+ technical specifications and workflow diagrams, cutting requirement-gathering time from eight weeks to three.</li>
+          <li>Ran post-implementation consulting with governance checkpoints: incident resolution time down 30%, system availability above 99%.</li>
+          <li>Built dashboards and reports that cut reporting analysis time by 80%.</li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-    </div>
-  </header>
-
-  <main class="main">
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
-
-      <img src="assets/img/hero-img.jpg" alt="" data-aos="fade-in">
-
-      <div class="container d-flex flex-column align-items-center justify-content-center text-center" data-aos="fade-up" data-aos-delay="100">
-        <h4>I am</h4>
-        <h2>AMGAD ABOUL SEOUD</h2>
-        <p><span class="typed" data-typed-items="Digital Transformation Project Manager, ERP Project Manager, Frontend Web Developer"></span></p>
-
-        <div class="col-lg-6 col-12 py-6 pb-0 pt-lg-0">
-          <div class="video-container" id="video-container">
-              <video id="video" width="100%" height="auto" poster="./assets/img/itro-video.mp4">
-                  <source src="./assets/img/itro-video.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-              </video>
-              <button id="play-button" class="btn-play">
-                  <span>▶</span>
-              </button>
-              <button id="close-button" class="btn-close" style="display: none;">
-                <span>&times;</span>
-              </button>
-              <h5 class="custom-h5">Play Video</h5>
-          </div>
-        </div>
       </div>
-      
-
-    </section><!-- /Hero Section -->
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-          <div class="col-md-6">
-
-            <div class="row justify-content-between gy-4">
-              <div class="col-lg-5">
-                <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
-              </div>
-              <div class="col-lg-7 about-info">
-                <p><strong>Name: </strong> <span>Amgad Aboul Seoud</span></p>
-                <p><strong>Profile: </strong> <span>FrontEnd Web developer</span></p>
-                <p><strong>Email: </strong> <span>amgad_a.soud@outlook.com</span></p>
-                <p><strong>Phone: </strong> <span>(+20) 100-446-6364</span></p>
-              </div>
-            </div>
-
-            <div class="skills-content skills-animation">
-
-              <h5>Skills</h5>
-
-              <div class="progress">
-                <span class="skill"><span>HTML</span> <i class="val">100%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div><!-- End Skills Item -->
-
-              <div class="progress">
-                <span class="skill"><span>CSS</span> <i class="val">95%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div><!-- End Skills Item -->
-
-              <div class="progress">
-                <span class="skill"><span>JavaScript</span> <i class="val">75%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div><!-- End Skills Item -->
-
-              <div class="progress">
-                <span class="skill"><span>Angular</span> <i class="val">75%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div><!-- End Skills Item -->
-
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="about-me">
-              <h4>About me</h4>
-              <p>
-                Hi, I’m <span class="custom-span">Amgad Aboul Seoud</span>—an IT Manager and Digital Transformation Project Manager with 15+ years of experience in ERP delivery and IT operations. I lead Microsoft Dynamics 365 Finance &amp; Operations and Supply Chain Management implementations in hospitality, and I have managed IT for two hotels. Alongside this, I work as a freelance front-end web developer, building responsive, user-friendly websites. <br>
-                <br> I'm proficient in a wide range of technologies, including <span class="custom-span">HTML, CSS, JS,</span> and frameworks like <span class="custom-span">Angular.</span> I am dedicated to delivering high-quality, user-friendly web applications and creating digital solutions that not only meet but exceed client expectations. <br>
-                 <br> Thank you! If you’re interested in collaborating or want to learn more about my work, I’d love to hear from you. Feel free to reach out to me at <span class="custom-span"><a href="mailto:amgad_a.soud@outlook.com">amgad_a.soud@outlook.com</a></span>. You can also find me on LinkedIn and GitHub using the links below."
-                
-              </p>
-            </div>
-          </div>
-        </div>
-
+      <div class="job rv">
+        <div class="when">July 2014 &ndash; June 2017</div>
+        <h3>IT Manager</h3>
+        <div class="org">Shepheard Hotel (200+ rooms) &middot; Cairo, Egypt</div>
+        <ul>
+          <li>Directed IT infrastructure upgrades and financial system rollouts (payroll and finance modules), cutting manual processing time by 25%.</li>
+          <li>Installed and integrated <b>Fidelio PMS</b> with hospitality applications for front and back office, supporting 50+ daily users.</li>
+          <li>Kept critical systems at 99% availability with zero unplanned outages, in line with PCI and local data protection rules.</li>
+          <li>Trained and supported 180+ staff; ticket resolution time down 35%.</li>
+          <li>Managed third-party vendors, negotiating SLAs and overseeing contracts.</li>
+        </ul>
       </div>
-
-    </section><!-- /About Section -->
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>IT Manager | Digital Transformation Project Manager | Frontend Web Developer</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row">
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Summary</h3>
-
-            <div class="resume-item pb-0">
-              <h4>Amgad Aboul Seoud</h4>
-              <p><em>IT Manager and Digital Transformation Project Manager with 15+ years of experience in ERP delivery and IT operations. Leads Microsoft Dynamics 365 Finance &amp; Operations and Supply Chain Management implementations in hospitality. Skilled in hybrid Agile/Waterfall delivery, change management, vendor and SLA governance, risk management and end-user training. Sustained a 90% on-time, on-budget delivery rate across 12+ concurrent initiatives. Also a freelance front-end web developer since 2022.</em></p>
-              <ul>
-                <li>Giza, EGYPT</li>
-                <li>(+20) 100-446-6364</li>
-                <li><a href="mailto:amgad_a.soud@outlook.com">amgad_a.soud@outlook.com</a></li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Master of Software Engineering</h4>
-              <h5>2022 - Present</h5>
-              <p><em>Faculty of computers &amp; Artificial Intelligence, Helwan University, EG</em></p>
-              <p>Specializing in developing advanced software solutions and exploring the latest advancements in software development lifecycle (SDLC)</p>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-              <h4>Diploma In Computer Science </h4>
-              <h5>2018 - 2020</h5>
-              <p><em>Faculty of computers &amp; Information System , Cairo University, EG</em></p>
-              <p>Graduated with a grade of Very Good, focusing on foundational and advanced concepts in computer science, preparing for a career in software development and IT.</p>
-            </div><!-- Edn Resume Item -->
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Digital Transformation Project Manager</h4>
-              <h5>July 2017 - Present</h5>
-              <p><em>EGOTH, Cairo, EG </em></p>
-              <ul>
-                <li>Led end-to-end ERP implementations in hospitality, integrating Dynamics 365 Finance &amp; Supply Chain Management to improve operational efficiency by 25% and reduce total costs by 15%.</li>
-                <li>Led cross-functional teams of 10+ members and set up project governance and risk management protocols that sustained a 90% on-time, on-budget delivery rate.</li>
-                <li>Oversaw project budgets across 12+ concurrent initiatives, from planning to close-out.</li>
-                <li>Designed and ran role-based training for 500+ end-users and system administrators, reaching 90%+ proficiency within 30 days of go-live.</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-              <h4>Frontend Web Developer</h4>
-              <h5>March 2022 - Present</h5>
-              <p><em>Freelance</em></p>
-              <ul>
-                <li>Developing simple, static websites using HTML, CSS, and basic JavaScript.</li>
-                <li>Ensuring websites look good on all devices by implementing responsive design.</li>
-                <li>Translating design mockups from tools like Figma into functional web pages.</li>
-                <li>Continuously learning new technologies and frameworks to stay updated with industry trends.</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-          </div>
-
-        </div>
-
+      <div class="job rv">
+        <div class="when">July 2012 &ndash; June 2014</div>
+        <h3>IT Manager</h3>
+        <div class="org">Cecil Hotel (150+ rooms) &middot; Alexandria, Egypt</div>
+        <ul>
+          <li>Ran full-scope IT operations for a 150+ room hotel, enforcing SLAs at 98% system availability.</li>
+          <li>Integrated Fidelio PMS with financial modules, cutting manual data-entry errors by 35% and speeding up nightly audit cycles.</li>
+          <li>Upgraded 10+ modules with under 1% downtime during cutovers.</li>
+          <li>Set up IT governance and asset inventory controls for 150+ hardware assets, reducing procurement costs by 20%.</li>
+        </ul>
       </div>
-
-    </section><!-- /Resume Section -->
-
-    <!-- Services Section -->
-    <section id="services" class="services section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Services</h2>
-        <p>Developing visually stunning, user-friendly websites that stand out and enhance online presence.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-item  position-relative">
-              <div class="icon">
-                <i class="bi bi-activity"></i>
-                
-              </div>
-              <a href="#" class="stretched-link">
-                <h3>Responsive Web Design</h3>
-              </a>
-              <p>Creating visually appealing and adaptable websites that provide a seamless experience across all devices.</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-item position-relative">
-              <div class="icon">
-                <i class="bi bi-broadcast"></i>
-              </div>
-              <a href="#" class="stretched-link">
-                <h3>User Interface (UI) Development</h3>
-              </a>
-              <p>Crafting intuitive and engaging user interfaces that enhance user interaction and satisfaction.</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="service-item position-relative">
-              <div class="icon">
-                <i class="bi bi-easel"></i>
-              </div>
-              <a href="#" class="stretched-link">
-                <h3>Cross-Browser Compatibility</h3>
-              </a>
-              <p>Ensuring consistent performance and appearance across different web browsers.</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="service-item position-relative">
-              <div class="icon">
-                <i class="bi bi-bounding-box-circles"></i>
-              </div>
-              <a href="#" class="stretched-link">
-                <h3>Performance Optimization</h3>
-              </a>
-              <p>Enhancing website speed and performance to improve user experience and search engine ranking.</p>
-              <a href="#" class="stretched-link"></a>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-            <div class="service-item position-relative">
-              <div class="icon">
-                <i class="bi bi-calendar4-week"></i>
-              </div>
-              <a href="#" class="stretched-link">
-                <h3>API Integration</h3>
-              </a>
-              <p>Implementing and managing APIs to connect your frontend applications with backend services, ensuring seamless data flow and functionality.</p>
-              <a href="#" class="stretched-link"></a>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
-            <div class="service-item position-relative">
-              <div class="icon">
-                <i class="bi bi-chat-square-text"></i>
-              </div>
-              <a href="#" class="stretched-link">
-                <h3>Code Review and Quality Assurance</h3>
-              </a>
-              <p>Providing thorough code reviews and quality assurance to ensure that your frontend development projects are maintainable, efficient, and free from bugs.</p>
-              <a href="#" class="stretched-link"></a>
-            </div>
-          </div><!-- End Service Item -->
-
-        </div>
-
+      <div class="job rv">
+        <div class="when">July 2005 &ndash; June 2012</div>
+        <h3>ERP Specialist</h3>
+        <div class="org">EGOTH &middot; Cairo, Egypt</div>
+        <ul>
+          <li>Worked with vendors to validate ERP compatibility and deploy payroll, financial and logistics modules.</li>
+          <li>Designed ETL data migration strategies that preserved 100% data integrity across 50,000+ records.</li>
+          <li>Monitored ERP performance and improved system efficiency by 20% and user satisfaction by 15%.</li>
+          <li>Trained and mentored 30+ managers and end users; post-launch support tickets down 25%.</li>
+        </ul>
       </div>
-
-    </section><!-- /Services Section -->
-
-    
-
-    
-
-    <!-- Pricing Section -->
-    <!-- <section id="pricing" class="pricing section">
-
-      
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Pricing</h2>
-        <p>Discover our transparent and competitive pricing plans tailored to meet your unique needs and budget.</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 gx-lg-5">
-
-          <div class="col-lg-6">
-            <div class="pricing-item d-flex justify-content-between">
-              <h3>Portrait Photography</h3>
-              <h4>$160.00</h4>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="pricing-item d-flex justify-content-between">
-              <h3>Fashion Photography</h3>
-              <h4>$300.00</h4>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="pricing-item d-flex justify-content-between">
-              <h3>Sports Photography</h3>
-              <h4>$200.00</h4>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="pricing-item d-flex justify-content-between">
-              <h3>Still Life Photography</h3>
-              <h4>$120.00</h4>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="pricing-item d-flex justify-content-between">
-              <h3>Wedding Photography</h3>
-              <h4>$500.00</h4>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="pricing-item d-flex justify-content-between">
-              <h3>Photojournalism</h3>
-              <h4>$200.00</h4>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section> -->
-    <!-- End of Pricing Section -->
-
-    <!-- Faq Section -->
-    <section id="faq" class="faq section">
-
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="content px-xl-5">
-              <h3><span>Frequently Asked </span><strong>Questions</strong></h3>
-              <p>
-                Check out our FAQ section for quick and clear answers to the most common questions about our services, pricing, and more to help you get started quickly.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
-
-            <div class="faq-container">
-              <div class="faq-item faq-active">
-                <h3><span class="num">1.</span> <span>What tools and skills do you utilize for building websites?</span></h3>
-                <div class="faq-content">
-                  <p>To build high-quality, user-friendly websites, I use a variety of tools and skills including HTML, CSS, JavaScript, and frontend frameworks like Angular. I ensure responsive design for various devices, optimize performance. My toolkit also includes Git for version control, and API integration for seamless data exchange. Testing and debugging.</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-              <div class="faq-item">
-                <h3><span class="num">2.</span> <span>What is responsive design?</span></h3>
-                <div class="faq-content">
-                  <p>Responsive design ensures that a website looks and functions well on all devices, regardless of screen size. It uses flexible layouts, images, and CSS media queries to adapt to different devices.</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-              <div class="faq-item">
-                <h3><span class="num">3.</span> <span>How do you optimize a website's performance?</span></h3>
-                <div class="faq-content">
-                  <p>Performance optimization involves techniques like minimizing HTTP requests, optimizing images, using browser caching, and reducing the size of CSS and JavaScript files to improve load times and overall performance.</p>
-                </div>
-                <i class="faq-toggle bi bi-chevron-right"></i>
-              </div><!-- End Faq item-->
-
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-
-    </section><!-- /Faq Section -->
-
-    
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>For inquiries or collaborations, reach out to us using the form below – we're excited to connect with you!</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="info-wrap" data-aos="fade-up" data-aos-delay="200">
-          <div class="row gy-5">
-
-            <div class="col-lg-4">
-              <div class="info-item d-flex align-items-center">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Address</h3>
-                  <p>Cairo, EGYPT</p>
-                </div>
-              </div>
-            </div><!-- End Info Item -->
-
-            <div class="col-lg-4">
-              <div class="info-item d-flex align-items-center">
-                <i class="bi bi-telephone flex-shrink-0"></i>
-                <div>
-                  <h3>Call Us</h3>
-                  <p>+2 0100 44663 64</p>
-                </div>
-              </div>
-            </div><!-- End Info Item -->
-
-            <div class="col-lg-4">
-              <div class="info-item d-flex align-items-center">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email Us</h3>
-                  <a href="mailto:amgad_a.soud@outlook.com">amgad_a.soud@outlook.com</a>
-                </div>
-              </div>
-            </div><!-- End Info Item -->
-
-          </div>
-        </div>
-
-        <form action="/.netlify/functions/send-email" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
-          <div class="row gy-4">
-              <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-              </div>
-              <div class="col-md-6">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required>
-              </div>
-              <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required>
-              </div>
-              <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required></textarea>
-              </div>
-              <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-                  <button type="submit">Send Message</button>
-              </div>
-          </div>
-      </form>
-      <!-- End Contact Form -->
-
-      </div>
-
-    </section><!-- /Contact Section -->
-
-  </main>
-
-  <footer id="footer" class="footer accent-background">
-
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">amgad-aboulseoud</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://wa.me/+201004466364" target="_blank"><i class="bi bi-whatsapp"></i></a>
-        <a href="https://www.facebook.com/amgad.abouelseoud/" target="_blank"><i class="bi bi-facebook"></i></a>
-        <a href="https://github.com/asoud80" target="_blank"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/amgad-aboulseoud/" target="_blank"><i class="bi bi-linkedin"></i></a>
-      </div>
-      <div class="credits">
-
-        Designed by <a href="https://amgad-aboul-seoud.netlify.app/">Amgad Aboul Seoud</a>
+      <div class="job rv">
+        <div class="when">July 2003 &ndash; June 2005</div>
+        <h3>IT Specialist</h3>
+        <div class="org">Three Chefs &middot; Cairo, Egypt</div>
+        <ul>
+          <li>Implemented <b>Microsoft Dynamics GP</b> end to end: General Ledger, Accounts Payable, Accounts Receivable and reporting.</li>
+          <li>Supported 50+ users across finance, procurement and operations at 99% availability, resolving 95% of tickets within 24 hours.</li>
+        </ul>
       </div>
     </div>
+  </div>
+</section>
 
-  </footer>
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker">Projects</div>
+    <h2>Selected work</h2>
+    <div class="grid g2">
+      <div class="card rv">
+        <h3>Microsoft Dynamics 365 Enterprise Rollout</h3>
+        <p>Rollout of Dynamics 365 Finance &amp; Operations and Supply Chain Management, with AI-powered analytics. Unified workflows across Finance, HR and SCM and removed 5 legacy reporting silos, cutting reconciliation time by 50%. 12+ concurrent projects tracked by milestone.</p>
+        <div style="margin-top:12px"><span class="tag">Dynamics 365</span><span class="tag">Finance</span><span class="tag">HR</span><span class="tag">SCM</span></div>
+      </div>
+      <div class="card rv">
+        <h3>Web &amp; Mobile Asset Tracking System</h3>
+        <p>Web and mobile application for 200,000+ assets and 30+ users, with QR code scanning, real-time inventory updates and AI-powered analytics. Reduced duplicate asset purchases by 40%.</p>
+        <div style="margin-top:12px"><span class="tag">ASP.NET</span><span class="tag">SQL Server</span><span class="tag">JavaScript</span><span class="tag">QR scanning</span></div>
+      </div>
+      <div class="card rv">
+        <h3>Microsoft Dynamics GP Implementation</h3>
+        <p>Configured and rolled out Dynamics GP covering General Ledger, Accounts Payable, Accounts Receivable and financial reporting, with SQL Server stored procedures and automated data validation.</p>
+        <div style="margin-top:12px"><span class="tag">Dynamics GP</span><span class="tag">SQL Server</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<section id="skills">
+  <div class="wrap">
+    <div class="kicker">Skills</div>
+    <h2>What I work with</h2>
+    <div class="grid g2">
+      <div class="card skillgroup rv"><h3>ERP &amp; digital transformation</h3>
+        <span class="tag">Dynamics 365 F&amp;O</span><span class="tag">Supply Chain Management</span><span class="tag">Project Operations</span><span class="tag">Dynamics GP</span><span class="tag">Sure Step</span><span class="tag">Data migration (ETL)</span><span class="tag">System integration</span><span class="tag">UAT</span></div>
+      <div class="card skillgroup rv"><h3>IT &amp; project management</h3>
+        <span class="tag">IT governance</span><span class="tag">SLA management</span><span class="tag">Vendor management</span><span class="tag">Hybrid Agile / Waterfall</span><span class="tag">Scrum</span><span class="tag">Risk management</span><span class="tag">Change management</span><span class="tag">Budget ownership</span><span class="tag">KPI reporting</span><span class="tag">ROI analysis</span></div>
+      <div class="card skillgroup rv"><h3>Technical</h3>
+        <span class="tag">SQL Server</span><span class="tag">Oracle</span><span class="tag">MongoDB</span><span class="tag">ASP.NET</span><span class="tag">HTML5 / CSS3</span><span class="tag">JavaScript</span><span class="tag">Git</span><span class="tag">Jira</span><span class="tag">Fidelio PMS</span></div>
+      <div class="card skillgroup rv"><h3>Leadership</h3>
+        <span class="tag">Team leadership</span><span class="tag">Stakeholder engagement</span><span class="tag">Training facilitation</span><span class="tag">Requirements gathering</span><span class="tag">Business analysis</span></div>
+    </div>
+    <div class="grid g2" style="margin-top:18px">
+      <div class="card rv"><h3>Education</h3><p>Diploma in Computer Science, Cairo University (completed 2020).</p></div>
+      <div class="card rv"><h3>Freelance web development</h3><p>Responsive, static websites in HTML, CSS and JavaScript, built from Figma designs. Since March 2022.</p></div>
+    </div>
+  </div>
+</section>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="kicker">Contact</div>
+    <h2>Let&rsquo;s talk</h2>
+    <p class="lead">Open to IT management and digital transformation roles in Egypt. The fastest way to reach me is email or WhatsApp.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:amgad_a.soud@outlook.com">amgad_a.soud@outlook.com</a>
+      <a class="btn ghost" href="https://wa.me/201004466364" target="_blank" rel="noopener">WhatsApp +20 100 446 6364</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/amgad-aboulseoud/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/asoud80" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p style="margin-top:22px;color:var(--muted);font-size:14px">Giza / Cairo, Egypt</p>
+  </div>
+</section>
+</main>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<footer><div class="wrap">&copy; <span id="yr">2026</span> Amgad Aboul Seoud</div></footer>
 
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+<script>
+(function(){
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
-
 </html>
-
